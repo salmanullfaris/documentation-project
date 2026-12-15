@@ -3,40 +3,53 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Website</title>
-  <!-- Link to an external CSS file (optional) -->
+  <title>Sample Web Project</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <h1>Welcome to My Website</h1>
+  <header class="navbar">
+    <div class="logo">BrandName</div>
     <nav>
-      <a href="#about">About</a> |
+      <a href="#features">Features</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main>
-    <section id="about">
-      <h2>About This Page</h2>
-      <p>This is a basic <strong>index.html</strong> template using semantic HTML5 elements.</p>
+    <section class="hero">
+      <h1>Build Something Clean</h1>
+      <p>A lightweight starter template connecting HTML, CSS, and JavaScript.</p>
+      <button id="cta-btn">Get Started</button>
     </section>
 
-    <section id="contact">
-      <h2>Quick Links</h2>
-      <ul>
-        <li><a href="https://developer.mozilla.org/" target="_blank">MDN Web Docs</a></li>
-        <li><a href="mailto:hello@example.com">Email Me</a></li>
-      </ul>
+    <section id="features" class="grid">
+      <div class="card">
+        <h3>Fast</h3>
+        <p>Zero heavy frameworks—just pure, responsive web standards.</p>
+      </div>
+      <div class="card">
+        <h3>Modular</h3>
+        <p>Clean separation between structure, styling, and interactivity.</p>
+      </div>
+      <div class="card">
+        <h3>Responsive</h3>
+        <p>Adapts smoothly to desktop, tablet, and mobile screens.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <h2>Send a Message</h2>
+      <form id="contact-form">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" rows="4" placeholder="How can we help?" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+      <p id="form-status" class="status-msg"></p>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 My Website</p>
-  </footer>
-
-  <!-- Link to an external JavaScript file (optional) -->
   <script src="script.js"></script>
 </body>
 </html>
